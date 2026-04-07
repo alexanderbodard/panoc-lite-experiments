@@ -1,0 +1,11 @@
+[project]
+name = "panoc-lite-experiments"
+version = "0.0.1"
+requires-python = ">=3.10"
+dependencies = ["alpaqa-mpc-benchmarks", "cmake>=3.31.0,<5", "ninja>=1.11.0,<2"]
+
+[tool.uv.sources]
+alpaqa-mpc-benchmarks = { workspace = true }
+
+[tool.uv.workspace]
+members = ["alpaqa-mpc-benchmarks"]

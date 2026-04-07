@@ -1,0 +1,11 @@
+build
+.venv
+.*cache
+__pycache__
+*.pyc
+problems/staging
+
+# Manifest.toml contains local path to Alpaqa_jll
+/Manifest.toml
+# Julia BinaryBuilder artifacts
+products/*.tar.gz
