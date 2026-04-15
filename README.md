@@ -65,3 +65,15 @@ and
 ```
 julia --project=. paper-experiments/sparse_logistic_regression_performance_profile.jl
 ```
+
+### CUTEst experiments
+
+To reproduce the CUTEst experiments, run
+```
+julia --project=. paper-experiments/cutest.jl
+```
+
+The performance profile from the paper can then be plotted by running
+```
+julia --project=. paper-experiments/cutest_performance_profiles.jl
+```
